@@ -1,0 +1,22 @@
+# City economy — admin issues coins; everything not listed keeps the mod default.
+
+[crafting.coin_mint]
+canCraftCoinMint = false
+canMint = false
+canMelt = false
+
+[loot.entities]
+enabled = false
+
+[loot.chests]
+enabled = false
+
+[events]
+startingRewards = false
+lootReplacements = false
+
+[villagers.modification]
+changeVanillaTrades = false
+changeModdedTrades = false
+changeWanderingTrades = false
+

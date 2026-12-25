@@ -1,0 +1,54 @@
+[
+  {
+    "mob": "mocreatures:boar",
+    "persecond": 0.12,
+    "attempts": 8,
+    "amount": { "minimum": 2, "maximum": 2, "groupdistance": 8 },
+    "addscoreboardtags": ["meriya.reserve_game"],
+    "conditions": {
+      "dimension": "minecraft:overworld", "mindist": 26, "maxdist": 56,
+      "minheight": 64, "maxheight": 93, "validspawn": true,
+      "maxlocal": 5, "maxthis": 14,
+      "and": { "biome": "minecraft:dark_forest" }
+    }
+  },
+  {
+    "mob": "mocreatures:deer_doe",
+    "persecond": 0.10,
+    "attempts": 8,
+    "amount": { "minimum": 2, "maximum": 2, "groupdistance": 10 },
+    "addscoreboardtags": ["meriya.reserve_game"],
+    "conditions": {
+      "dimension": "minecraft:overworld", "mindist": 26, "maxdist": 56,
+      "minheight": 64, "maxheight": 93, "validspawn": true,
+      "maxlocal": 5, "maxthis": 14,
+      "and": { "biome": "minecraft:dark_forest" }
+    }
+  },
+  {
+    "mob": "mocreatures:deer_stag",
+    "persecond": 0.045,
+    "attempts": 8,
+    "amount": { "minimum": 1, "maximum": 1, "groupdistance": 8 },
+    "addscoreboardtags": ["meriya.reserve_game"],
+    "conditions": {
+      "dimension": "minecraft:overworld", "mindist": 26, "maxdist": 56,
+      "minheight": 64, "maxheight": 93, "validspawn": true,
+      "maxlocal": 2, "maxthis": 6,
+      "and": { "biome": "minecraft:dark_forest" }
+    }
+  },
+  {
+    "mob": "mocreatures:turkey",
+    "persecond": 0.075,
+    "attempts": 8,
+    "amount": { "minimum": 2, "maximum": 2, "groupdistance": 8 },
+    "addscoreboardtags": ["meriya.reserve_game"],
+    "conditions": {
+      "dimension": "minecraft:overworld", "mindist": 26, "maxdist": 56,
+      "minheight": 64, "maxheight": 93, "validspawn": true,
+      "maxlocal": 5, "maxthis": 12,
+      "and": { "biome": "minecraft:dark_forest" }
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "currency": "lightmanscurrency:coin_copper",
+  "slotMaterial": "lightmanscurrency:coin_copper",
+  "ownedTables": true,
+  "craftingEnabled": false,
+  "casinoBuilderSurvival": false,
+  "questNpcs": false
+}

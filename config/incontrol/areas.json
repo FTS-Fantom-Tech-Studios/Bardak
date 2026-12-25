@@ -1,0 +1,13 @@
+[
+  {
+    "name": "meriya_reserve_game_v1",
+    "dimension": "minecraft:overworld",
+    "type": "box",
+    "x": -660,
+    "y": 78,
+    "z": 0,
+    "dimx": 50,
+    "dimy": 14,
+    "dimz": 175
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "when": "finalize",
+    "dimension": "minecraft:overworld",
+    "mob": ["mocreatures:boar", "mocreatures:deer_doe", "mocreatures:deer_stag", "mocreatures:turkey"],
+    "spawntype": "natural",
+    "incontrol": true,
+    "area": "meriya_reserve_game_v1",
+    "biome": "minecraft:dark_forest",
+    "result": "default"
+  },
+  {
+    "when": "finalize",
+    "dimension": "minecraft:overworld",
+    "mob": ["mocreatures:boar", "mocreatures:deer_doe", "mocreatures:deer_stag", "mocreatures:turkey"],
+    "spawntype": ["natural", "chunk_generation"],
+    "result": "deny"
+  }
+]
