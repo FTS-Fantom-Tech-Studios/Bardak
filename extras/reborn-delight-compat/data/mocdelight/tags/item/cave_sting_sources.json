@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mocreatures:cave_scorpion_stinger",
+      "required": false
+    }
+  ]
+}

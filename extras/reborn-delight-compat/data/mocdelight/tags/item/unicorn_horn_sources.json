@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mocreatures:unicorn_horn",
+      "required": false
+    }
+  ]
+}

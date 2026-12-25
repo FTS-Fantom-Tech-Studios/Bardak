@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mocreatures"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mocdelight"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "tag": "mocdelight:rat_for_cooking"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "tag": "mocdelight:cabbage_or_leaf"
+    },
+    {
+      "tag": "mocdelight:bread_or_slice"
+    }
+  ],
+  "result": {
+    "id": "mocreatures:rat_burger",
+    "count": 1
+  }
+}

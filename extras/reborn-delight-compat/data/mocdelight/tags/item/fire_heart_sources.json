@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mocreatures:heart_of_fire",
+      "required": false
+    }
+  ]
+}

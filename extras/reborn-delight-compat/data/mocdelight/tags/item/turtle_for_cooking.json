@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mocreatures:raw_turtle",
+      "required": false
+    }
+  ]
+}
