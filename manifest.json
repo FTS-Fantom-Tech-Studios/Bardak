@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "3.0.0",
   "files": {
     "config/fallingtree.json": {
       "sha256": "3352c130cea4b781476a7a085d1ae637100344f0948dc10dd8a615b4b0bbd638",
@@ -221,9 +221,9 @@
       "sha256": "819fda8059b210e9de8b9275c8b8e0d931054af5a5ad47771c72d9fd4ab85e88",
       "size": 2080436
     },
-    "mods/meriya-0.1.0-alpha.20.jar": {
-      "sha256": "a4b5df1d3fea2c9deb1c781f42dc0afa98349f296fa5d9989c38bcd2e56db65a",
-      "size": 1305991
+    "mods/meriya-0.1.0-alpha.21.jar": {
+      "sha256": "c5c02b46497a754cd3c6108b59901c61c70c44c8faed0b0ada26e223386477b5",
+      "size": 1301392
     },
     "mods/mocdelight-1.1.jar": {
       "sha256": "f3b50fffbbcbdfb9aa3e6ad2313e7498bb8e0dc6c7c68893cce555c60b61e343",
